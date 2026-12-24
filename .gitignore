@@ -1,0 +1,15 @@
+.gradle/
+.gradle-home/
+.tools/
+.android-sdk/
+local.properties
+**/build/
+*.apk
+.idea/
+*.iml
+*.jks
+*.keystore
+*.p12
+secrets.properties
+env.cfg
+.probe/
